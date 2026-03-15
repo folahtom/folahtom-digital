@@ -1,0 +1,598 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Folahtom Digital | Service Partner</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Inter',sans-serif;
+margin:0;
+background:#f6f6f7;
+color:#202223;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#ffffff;
+border-bottom:1px solid #e1e3e5;
+padding:14px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar a{
+text-decoration:none;
+margin-right:20px;
+color:#202223;
+font-weight:500;
+}
+
+.nav-right a{
+background:#008060;
+color:white;
+padding:10px 16px;
+border-radius:6px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+max-width:1250px;
+margin:auto;
+padding:20px 30px;
+font-size:14px;
+color:#6d7175;
+}
+
+/* LAYOUT */
+
+.wrapper{
+max-width:1250px;
+margin:auto;
+padding:10px 30px 60px;
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+}
+
+/* CARDS */
+
+.card{
+background:white;
+border-radius:12px;
+padding:28px;
+box-shadow:0 1px 3px rgba(0,0,0,0.08);
+margin-bottom:25px;
+}
+
+.header{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.logo{
+width:80px;
+height:80px;
+border-radius:10px;
+object-fit:cover;
+}
+
+h1{
+margin:0;
+font-size:30px;
+}
+
+.meta{
+color:#6d7175;
+font-size:14px;
+margin-top:6px;
+}
+
+/* BUTTON */
+
+.contact-btn{
+background:#008060;
+color:#fff;
+padding:12px 22px;
+border-radius:8px;
+font-weight:600;
+margin-top:12px;
+display:inline-block;
+cursor:pointer;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:14px;
+}
+
+.tag{
+background:#eef1f3;
+padding:8px 12px;
+border-radius:8px;
+font-size:13px;
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.project{
+border:1px solid #e1e3e5;
+border-radius:10px;
+overflow:hidden;
+transition:.2s;
+background:#fff;
+}
+
+.project:hover{
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+transform:translateY(-3px);
+}
+
+.thumb{
+height:120px;
+background:#ddd;
+}
+
+.project-content{
+padding:15px;
+}
+
+.project h3{
+margin:0;
+}
+
+/* STARS */
+
+.stars{
+color:#ffb800;
+font-size:16px;
+}
+
+/* REVIEW */
+
+.review{
+border-top:1px solid #e1e3e5;
+padding-top:16px;
+margin-top:16px;
+}
+
+.review-name{
+font-weight:600;
+}
+
+/* RATING BARS */
+
+.progress{
+height:8px;
+background:#e4e5e7;
+border-radius:6px;
+margin:6px 0;
+}
+
+.bar{
+height:8px;
+background:#008060;
+border-radius:6px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+position:sticky;
+top:30px;
+height:fit-content;
+}
+
+.contact-box{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* MODAL */
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+justify-content:center;
+align-items:center;
+}
+
+.modal-content{
+background:white;
+padding:30px;
+border-radius:10px;
+width:400px;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+background:#008060;
+color:white;
+border:none;
+padding:12px 16px;
+margin-top:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.wrapper{
+grid-template-columns:1fr;
+}
+
+.portfolio{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div>
+<a href="#"><strong>Partner Directory</strong></a>
+<a href="#">Services</a>
+<a href="#">Resources</a>
+</div>
+
+<div class="nav-right">
+<a href="#" onclick="openModal()">Contact</a>
+</div>
+
+</div>
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+
+Home / Partner Directory / Folahtom Digital
+
+</div>
+
+<!-- MAIN -->
+
+<div class="wrapper">
+
+<div>
+
+<!-- HEADER -->
+
+<div class="card">
+
+<div class="header">
+
+<img src="logo.png" class="logo">
+
+<div>
+
+<h1>Folahtom Digital</h1>
+
+<div class="meta">
+Service partner • <span class="stars">★★★★★</span> 5.0 (113) • Partner since October 2022
+</div>
+
+<div class="contact-btn" onclick="openModal()">
+Contact Folahtom Digital
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<div class="card">
+
+<h2>About</h2>
+
+<p>
+Folahtom Digital is not just another web agency; we are your dedicated partners in digital excellence.
+</p>
+
+<p>
+We specialize in building high-conversion websites on Shopify, WordPress and other platforms paired with full-scale digital marketing strategies designed to launch your brand to new heights.
+</p>
+
+<p>
+Founded on the principles of trust and premium delivery, our close-knit team provides the personalized attention needed to scale your business.
+</p>
+
+<p>
+We don't just build sites — we build momentum.
+</p>
+
+</div>
+
+<!-- SERVICES -->
+
+<div class="card">
+
+<h2>Specialized services</h2>
+
+<div class="services">
+
+<span class="tag">Store build or redesign</span>
+<span class="tag">Theme customization</span>
+<span class="tag">Headless commerce</span>
+<span class="tag">Store migration</span>
+<span class="tag">Conversion rate optimization</span>
+
+</div>
+
+</div>
+
+<!-- OTHER SERVICES -->
+
+<div class="card">
+
+<h2>Other services</h2>
+
+<div class="services">
+
+<span class="tag">Custom apps</span>
+<span class="tag">Site performance</span>
+<span class="tag">Troubleshooting</span>
+<span class="tag">Product setup</span>
+<span class="tag">Analytics tracking</span>
+<span class="tag">Business strategy</span>
+<span class="tag">Social media marketing</span>
+<span class="tag">Custom domain setup</span>
+
+</div>
+
+</div>
+
+<!-- INDUSTRIES -->
+
+<div class="card">
+
+<h2>Industries</h2>
+
+<div class="services">
+
+<span class="tag">Clothing and fashion</span>
+<span class="tag">Food and drink</span>
+<span class="tag">Health and beauty</span>
+<span class="tag">Electronics</span>
+<span class="tag">Jewelry and accessories</span>
+
+</div>
+
+</div>
+
+<!-- PORTFOLIO -->
+
+<div class="card">
+
+<h2>Featured work</h2>
+
+<div class="portfolio">
+
+<div class="project">
+<div class="thumb"></div>
+<div class="project-content">
+<h3>Muslima Wear</h3>
+<p>Ground-up store design including marketing integrations.</p>
+<a href="https://muslimawear.shop">View project</a>
+</div>
+</div>
+
+<div class="project">
+<div class="thumb"></div>
+<div class="project-content">
+<h3>Beauty Care Bag</h3>
+<p>High-volume cosmetics ecommerce platform.</p>
+<a href="https://beautycarebag.com">View project</a>
+</div>
+</div>
+
+<div class="project">
+<div class="thumb"></div>
+<div class="project-content">
+<h3>Just Herbs</h3>
+<p>Custom checkout and upsell features.</p>
+<a href="https://www.justherbs.in">View project</a>
+</div>
+</div>
+
+<div class="project">
+<div class="thumb"></div>
+<div class="project-content">
+<h3>Shay Jewelry</h3>
+<p>Speed optimization and UX improvements.</p>
+<a href="https://shayjewelry.com">View project</a>
+</div>
+</div>
+
+<div class="project">
+<div class="thumb"></div>
+<div class="project-content">
+<h3>Milas Keeper</h3>
+<p>Product page redesign and troubleshooting.</p>
+<a href="https://milaskeeper.com">View project</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- RATINGS -->
+
+<div class="card">
+
+<h2>Rating</h2>
+
+<p><strong>5.0 overall rating</strong> based on 113 reviews</p>
+
+<div>5 star</div>
+<div class="progress"><div class="bar" style="width:95%"></div></div>
+
+<div>4 star</div>
+<div class="progress"><div class="bar" style="width:4%"></div></div>
+
+<div>3 star</div>
+<div class="progress"><div class="bar" style="width:0%"></div></div>
+
+<div>2 star</div>
+<div class="progress"><div class="bar" style="width:0%"></div></div>
+
+<div>1 star</div>
+<div class="progress"><div class="bar" style="width:1%"></div></div>
+
+</div>
+
+<!-- REVIEWS -->
+
+<div class="card">
+
+<h2>Reviews</h2>
+
+<div class="review">
+<div class="review-name">Run Fit Central — Mar 2, 2026</div>
+<p>Quality of work: 5 | Communication: 5</p>
+<p>Service reviewed: Ongoing website management</p>
+</div>
+
+<div class="review">
+<div class="review-name">Groovetone Records — Jan 5, 2026</div>
+<p>Quality of work: 5 | Communication: 5</p>
+<p>Great experience working with the Folahtom Digital team.</p>
+</div>
+
+<div class="review">
+<div class="review-name">Jacqueline Rose — Nov 11, 2025</div>
+<p>Quality of work: 5 | Communication: 5</p>
+<p>Professional, diligent and incredibly timely team.</p>
+</div>
+
+<div class="review">
+<div class="review-name">Paw & Perch — Oct 29, 2025</div>
+<p>Quality of work: 4 | Communication: 5</p>
+<p>Fast and responsive during customization.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<div class="contact-box">
+
+<h3>Contact Folahtom Digital</h3>
+
+<p><strong>Email</strong><br>
+folahtomdigitals@gmail.com
+</p>
+
+<p><strong>Location</strong><br>
+Manchester, United Kingdom
+</p>
+
+<p><strong>Languages</strong><br>
+English
+</p>
+
+<p><strong>Price range</strong><br>
+$80 – $10,000
+</p>
+
+<p><strong>Social</strong></p>
+
+<a href="https://www.facebook.com/folahtomdigitals">Facebook</a><br>
+<a href="https://www.linkedin.com/company/folahtom-digital/">LinkedIn</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTACT MODAL -->
+
+<div class="modal" id="contactModal">
+
+<div class="modal-content">
+
+<h3>Contact Folahtom Digital</h3>
+
+<input type="text" placeholder="Your name">
+
+<input type="email" placeholder="Your email">
+
+<textarea placeholder="How can we help?"></textarea>
+
+<button>Send message</button>
+
+</div>
+
+</div>
+
+<script>
+
+function openModal(){
+document.getElementById("contactModal").style.display="flex"
+}
+
+window.onclick=function(e){
+let modal=document.getElementById("contactModal")
+if(e.target==modal){
+modal.style.display="none"
+}
+}
+
+</script>
+
+</body>
+</html>
+```
